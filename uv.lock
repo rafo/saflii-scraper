@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.13"
 
 [[package]]
@@ -1025,15 +1025,15 @@ wheels = [
 
 [[package]]
 name = "ragflow-sdk"
-version = "0.26.4"
+version = "1.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beartype" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1f/0b/d249aa1dda5fb159b650775a8cd4ed754137aafa536b11fd40f049d435ad/ragflow_sdk-0.26.4.tar.gz", hash = "sha256:75712f51382ff567f01badea84daa836151c968cf0c7717f93facc60353a02c6", size = 10053, upload-time = "2026-07-07T13:35:28.022Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/69/cc/ded65f343b476f764568caae382cf63c73b7fbbfb3fc881b8fdf6af8744e/ragflow_sdk-1.1.0.tar.gz", hash = "sha256:f7004c9f4edea30515d16e7e75e6ac998cf525bfc8268f9e13c468b75618f6a8", size = 12829, upload-time = "2026-12-07T11:51:40.285Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/81/59/b6aeb6aaa2832d9011ed17bc9f78df8aaf36840a3ffd5c6b6fe8ae9f7bf8/ragflow_sdk-0.26.4-py3-none-any.whl", hash = "sha256:30b79776013a23fd9da59a04fa6deed29f4a83b9741dd68322eddbbdc533175d", size = 17492, upload-time = "2026-07-07T13:35:28.987Z" },
+    { url = "https://files.pythonhosted.org/packages/1a/4d/98e00b58a9a0f84ce3f0f543cdb78682f97309f0646c122a20a6a2c42b05/ragflow_sdk-1.1.0-py3-none-any.whl", hash = "sha256:6b49005c7ed563b9807d9cb20669fdb111e59557fd2b7c2c1785d50b9af9f071", size = 18643, upload-time = "2026-12-07T11:51:39.202Z" },
 ]
 
 [[package]]
